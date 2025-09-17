@@ -1,0 +1,179 @@
+.league-box {
+	position: relative;
+	background: $white;
+	box-shadow: $box-shadow;
+	border-radius: $spacer * 2;
+	margin-bottom: $spacer * 2;
+	&__top {
+		display: flex;
+		padding-top: $spacer * 2;
+	}
+	&__content-area {
+		flex: 1;
+		padding: 0 $spacer * 2 $spacer * 2;
+	}
+	&__index {
+		width: 32px;
+		height: 24px;
+		font-size: $font-size-small;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		background: $blue-500;
+		color: $blue-50;
+		border-radius: 0 50% 50% 0;
+		margin-top: $spacer * 2;
+	}
+	&__team {
+		display: flex;
+		align-items: center;
+		margin-bottom: $spacer * 2;
+	}
+	&__team-img {
+		max-width: $icon-size-lg;
+	}
+	&__team-title {
+		font-size: $font-size-base;
+		font-weight: 600;
+		color: $gray-900;
+		margin-left: $spacer * 2;
+	}
+	&__score {
+		margin-bottom: $spacer * 2;
+	}
+	&__score-chart {
+		height: 4px;
+		margin-bottom: $spacer;
+		border-radius: $spacer;
+	}
+	&__score-text {
+		font-size: 14px;
+		color: $gray-500;
+		text-align: right;
+		> span {
+			margin-left: $spacer * 1.5;
+		}
+	}
+	&__team-form {
+		text-align: right;
+	}
+	&__team-form-label {
+		display: inline-block;
+		box-shadow: inset 0px 8px 20px rgba(3, 2, 19, 0.1);
+		background: $blue-500;
+		border-radius: $spacer;
+		font-size: $font-size-lg;
+		line-height: $line-height-label;
+		color: $blue-50;
+		padding: $spacer $spacer * 2;
+		min-width: 144px;
+		text-align: center;
+	}
+	&__bottom {
+		display: flex;
+		border-top: 1px solid $gray-300;
+		padding: $spacer;
+		overflow-x: auto;
+		scrollbar-width: none;
+		-ms-overflow-style: none;
+		&::-webkit-scrollbar {
+			display: none; // Chrome, Safari
+		}
+	}
+	&__team-form-box {
+		background: $blue-100;
+		border-radius: $spacer;
+		flex: 0 0 160px;
+		margin: 0 $spacer / 2;
+		padding: $spacer / 2;
+		font-size: 12px;
+		color: $gray-500;
+	}
+	&__team-form-box-title {
+		text-align: center;
+	}
+	&__team-form-box-score {
+		font-size: $font-size-lg;
+		font-weight: 700;
+		color: $blue-600;
+		text-align: center;
+	}
+	&__team-form-summary {
+		flex: 0 0 220px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	&__team-form-summary-title {
+		margin-right: $spacer;
+	}
+	&__team-form-summary-label-wrapper {
+		display: flex;
+	}
+	&__team-form-summary-label {
+		display: flex;
+		border-radius: 50%;
+		margin-left: $spacer / 2;
+		width: 20px;
+		height: 20px;
+		align-items: center;
+		justify-content: center;
+		&--green {
+			background: $green;
+		}
+		&--gray {
+			background: $gray;
+		}
+		&--red {
+			background: $red;
+		}
+	}
+}
+@include media-breakpoint-up('md') {
+	.league-box {
+		&__team-form-summary {
+			flex: 0 0 340px;
+		}
+		&__content-area {
+			display: flex;
+		}
+		&__team {
+			flex: 1;
+			margin-bottom: 0;
+		}
+		&__score {
+			flex: 0 0 260px;
+			margin-top: $spacer / 2;
+			margin-bottom: 0;
+		}
+		&__team-form {
+			margin-left: $spacer * 2;
+		}
+	}
+}
+@include media-breakpoint-up('lg') {
+	.league-box {
+		&__team-form-box {
+			flex: 1;
+		}
+		&__team-form-summary {
+			flex: 0 0 340px;
+		}
+		&__score {
+			display: flex;
+			flex: 0 0 355px;
+			margin: 0;
+			align-items: center;
+		}
+		&__score-text {
+			margin-left: $spacer;
+		}
+		&__score-chart {
+			flex: 1;
+			margin-bottom: 0;
+		}
+		&__team-form {
+			align-self: center;
+		}
+	}
+}

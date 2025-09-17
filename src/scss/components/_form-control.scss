@@ -1,0 +1,18 @@
+.form-control {
+	display: block;
+	width: 100%;
+	padding: $spacer / 2 $spacer * 2;
+	font-size: 1rem;
+	font-weight: 400;
+	line-height: $line-height-base;
+	color: $gray-500;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	background-color: $white;
+	background-clip: padding-box;
+	border: $border-width solid $border-color;
+	border-radius: $spacer;
+	min-height: $inputHeight;
+	outline: none;
+}

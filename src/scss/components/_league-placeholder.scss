@@ -1,0 +1,51 @@
+.league-placeholder {
+	&__index,
+	&__image,
+	&__title,
+	&__score-chart,
+	&__score-text,
+	&__team-form-label {
+		background: $gray-10;
+	}
+	&__image {
+		width: 48px;
+		height: 48px;
+		border-radius: 50%;
+	}
+	&__title {
+		height: 24px;
+		width: 139px;
+		border-radius: $spacer * 2;
+	}
+	&__score-chart {
+		height: 12px;
+		width: 280px;
+		border-radius: $spacer * 2;
+		margin-left: auto;
+	}
+	&__score-text {
+		height: 12px;
+		width: 114px;
+		border-radius: $spacer * 2;
+		margin-left: auto;
+	}
+	&__team-form-label {
+		height: 56px;
+		box-shadow: none;
+	}
+}
+@include media-breakpoint-up('md') {
+	.league-placeholder {
+		&__score-chart {
+			margin-top: $spacer;
+		}
+	}
+}
+@include media-breakpoint-up('lg') {
+	.league-placeholder {
+		&__score-chart {
+			margin-top: 0;
+			margin-right: $spacer * 2;
+		}
+	}
+}

@@ -1,0 +1,14 @@
+.league-error {
+	min-height: 136px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	&__text {
+		color: $gray-500;
+		margin-top: $spacer * 1.5;
+	}
+}
+#league-box-not-found {
+	display: none;
+}
